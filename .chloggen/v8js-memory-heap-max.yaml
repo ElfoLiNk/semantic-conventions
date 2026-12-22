@@ -1,0 +1,7 @@
+change_type: enhancement
+component: v8js
+note: >
+  Add `v8js.memory.heap.max` metric for the maximum size the V8 heap can grow to,
+  from `v8.getHeapStatistics().heap_size_limit`.
+issues: [4214]
+subtext:
